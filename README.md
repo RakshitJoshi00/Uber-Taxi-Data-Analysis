@@ -2,7 +2,7 @@
 
 An interactive data analytics dashboard built on **200,000+ Uber trip records**. It covers data cleaning, feature engineering, trip segmentation with K-Means, and fare prediction with a Random Forest model.
 
-**🔗 Live Demo:** _add your Streamlit link here_
+**🔗 Live Demo:** https://uber-taxi-data-analysis.streamlit.app/
 
 ## Features
 - **Overview & Analysis:** KPI cards, trips by hour, weekday and month, fare and distance distributions, with year and month filters
